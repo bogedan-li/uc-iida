@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ukraine–China Industrial & Investment Development Association</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+}
+header {
+    background:#0B1F3A;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+nav {
+    background:#102A4C;
+    padding:10px;
+    text-align:center;
+}
+nav a {
+    color:#fff;
+    margin:0 15px;
+    text-decoration:none;
+}
+.hero {
+    background:#0B1F3A;
+    color:#fff;
+    padding:80px 20px;
+    text-align:center;
+}
+.hero h1 {
+    font-size:36px;
+}
+.section {
+    padding:60px 20px;
+    text-align:center;
+}
+.cards {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+.card {
+    background:#fff;
+    margin:10px;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+    background:#0B1F3A;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+button {
+    background:#C9A14A;
+    border:none;
+    padding:10px 20px;
+    color:#fff;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Ukraine–China Industrial & Investment Development Association</h2>
+<p>乌克兰-中国产业与投资发展总会</p>
+<p>Україно-Китайська асоціація розвитку</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Projects</a>
+<a href="#">Membership</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Connecting China & Ukraine</h1>
+<p>连接中国与乌克兰 · З’єднуємо Китай та Україну</p>
+<button>Join Membership</button>
+</div>
+
+<div class="section">
+<h2>Our Services / 我们的服务 / Наші послуги</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Investment</h3>
+<p>Project financing & M&A</p>
+</div>
+
+<div class="card">
+<h3>Industry</h3>
+<p>Factory & industrial parks</p>
+</div>
+
+<div class="card">
+<h3>Policy</h3>
+<p>Legal & tax support</p>
+</div>
+
+<div class="card">
+<h3>International</h3>
+<p>Trade & cooperation</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>About Us</h2>
+<p>
+We promote cooperation between China and Ukraine in industry and investment.
+</p>
+</div>
+
+<div class="section">
+<h2>Membership</h2>
+<p>Join our network and access investment opportunities.</p>
+<button>Apply Now</button>
+</div>
+
+<div class="section">
+<h2>Contact</h2>
+<p>Email: info@uc-iida.org</p>
+<p>Kyiv, Ukraine</p>
+</div>
+
+<footer>
+<p>© 2026 UC-IIDA. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
